@@ -1,0 +1,31 @@
+:root { font-family: Inter, system-ui, Arial, sans-serif; color: #182230; background: #f4f7fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.container { width: min(960px, 92%); margin: 42px auto; }
+header { margin-bottom: 26px; }
+.eyebrow { color: #315fba; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; font-size: .75rem; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 8px 0; }
+.subtitle { color: #64748b; }
+.panel, .result-card { background: white; border: 1px solid #e1e8f0; border-radius: 16px; padding: 22px; box-shadow: 0 8px 24px #1e293b0a; }
+label { display: block; font-weight: 700; margin-bottom: 10px; }
+textarea { width: 100%; resize: vertical; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px; font: inherit; line-height: 1.55; }
+textarea:focus { outline: 3px solid #dbeafe; border-color: #3b82f6; }
+.actions { display: flex; gap: 10px; margin-top: 14px; }
+button { border: 0; border-radius: 9px; padding: 11px 17px; font-weight: 700; cursor: pointer; background: #2459c5; color: white; }
+button:disabled { opacity: .6; cursor: wait; }
+button.secondary { background: #e8edf5; color: #263449; }
+#status { min-height: 20px; color: #64748b; margin-bottom: 0; }
+.results-section { margin-top: 30px; }
+.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+h2 { font-size: 1.35rem; }
+.engine { color: #64748b; font-size: .8rem; }
+.results { display: grid; gap: 14px; }
+.result-card h3 { margin: 0 0 12px; font-size: 1rem; }
+.field { margin: 9px 0; line-height: 1.5; overflow-wrap: anywhere; }
+.field strong { display: block; color: #64748b; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 3px; }
+.corrected { background: #ecfdf3; border-left: 3px solid #16a34a; padding: 10px 12px; border-radius: 5px; }
+.original { background: #fff5f5; border-left: 3px solid #ef4444; padding: 10px 12px; border-radius: 5px; }
+.tag { display: inline-block; padding: 4px 8px; border-radius: 20px; background: #eef2ff; color: #3730a3; font-size: .78rem; }
+.empty { color: #64748b; border: 1px dashed #cbd5e1; border-radius: 12px; padding: 24px; text-align: center; }
+footer { color: #94a3b8; text-align: center; margin: 35px 0; font-size: .85rem; }
+@media (max-width: 600px) { .container { margin: 24px auto; } .panel, .result-card { padding: 16px; } .section-heading { display: block; } }

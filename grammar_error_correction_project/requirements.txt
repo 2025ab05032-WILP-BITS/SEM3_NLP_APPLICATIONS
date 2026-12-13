@@ -1,0 +1,5 @@
+Flask>=3.0,<4.0
+language-tool-python>=2.8
+# Optional T5 support (large downloads; install only if you intend to use USE_T5=1):
+# transformers>=4.40
+# torch>=2.2

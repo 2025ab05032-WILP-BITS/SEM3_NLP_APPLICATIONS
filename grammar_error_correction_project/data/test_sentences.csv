@@ -1,0 +1,31 @@
+id,input,expected,should_change,category
+1,She go to college every day.,She goes to college every day.,1,Subject–verb agreement
+2,He have completed the assignment.,He has completed the assignment.,1,Subject–verb agreement
+3,They was playing cricket.,They were playing cricket.,1,Subject–verb agreement
+4,I am interested on NLP.,I am interested in NLP.,1,Preposition
+5,Each student have submitted the report.,Each student has submitted the report.,1,Subject–verb agreement
+6,The results of the experiment is significant.,The results of the experiment are significant.,1,Subject–verb agreement
+7,She discussed about the research proposal.,She discussed the research proposal.,1,Preposition
+8,He bought an university book.,He bought a university book.,1,Article and determiner
+9,I have seen him yesterday.,I saw him yesterday.,1,Verb tense and aspect
+10,The students completed their assignments.,The students completed their assignments.,0,Control
+11,She walks to school every morning.,She walks to school every morning.,0,Control
+12,They are studying for the examination.,They are studying for the examination.,0,Control
+13,He is an honest person.,He is an honest person.,0,Control
+14,We went to the library yesterday.,We went to the library yesterday.,0,Control
+15,The books are on the table.,The books are on the table.,0,Control
+16,My friends enjoy playing football.,My friends enjoy playing football.,0,Control
+17,Each of the answers is correct.,Each of the answers is correct.,0,Control
+18,She has been working here for two years.,She has been working here for two years.,0,Control
+19,An hour is enough for this task.,An hour is enough for this task.,0,Control
+20,The children were happy with the results.,The children were happy with the results.,0,Control
+21,He don't like coffee.,He doesn't like coffee.,1,Subject–verb agreement
+22,She don't understand the question.,She doesn't understand the question.,1,Subject–verb agreement
+23,We was waiting outside.,We were waiting outside.,1,Subject–verb agreement
+24,He is good in mathematics.,He is good at mathematics.,1,Preposition
+25,She is interested on machine learning.,She is interested in machine learning.,1,Preposition
+26,He bought a hourglass.,He bought an hourglass.,1,Article and determiner
+27,The dog chase the cats.,The dog chases the cats.,1,Subject–verb agreement
+28,My brother have a new laptop.,My brother has a new laptop.,1,Subject–verb agreement
+29,They has finished their work.,They have finished their work.,1,Subject–verb agreement
+30,I see her last week.,I saw her last week.,1,Verb tense and aspect

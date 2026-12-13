@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intelligent Grammar Correction</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">NLP • Grammar Error Detection & Correction</p>
+      <h1>Grammar Assistant</h1>
+      <p class="subtitle">Enter English text to detect grammatical errors and review suggested corrections.</p>
+    </header>
+
+    <section class="panel">
+      <label for="inputText">Your text</label>
+      <textarea id="inputText" rows="7" placeholder="Example: She go to college every day. They was playing cricket."></textarea>
+      <div class="actions">
+        <button id="checkBtn">Check Grammar</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="results-section">
+      <div class="section-heading">
+        <h2>Analysis results</h2>
+        <span id="engineName" class="engine"></span>
+      </div>
+      <div id="results" class="results">
+        <div class="empty">Your sentence-by-sentence results will appear here.</div>
+      </div>
+    </section>
+    <footer>Built with Flask, JavaScript and an NLP correction engine.</footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
