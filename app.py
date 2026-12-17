@@ -74,12 +74,24 @@ def generate_t5_correction(sentence: str) -> str:
 
 def process_sentence(sentence: str, use_overcorrection_guard: bool = True) -> dict:
     sentence = sentence.strip()
+    if not sentence:
+        return {
+            "original": "",
+            "has_error": False,
+            "identified_error": "None",
+            "error_category": "None",
+            "corrected": "",
+            "explanation": "Empty sentence."
+        }
+
     lt_matches = tool.check(sentence)
     t5_corrected = generate_t5_correction(sentence)
     similarity = difflib.SequenceMatcher(None, sentence.lower(), t5_corrected.lower()).ratio()
 
     if use_overcorrection_guard:
-        if len(lt_matches) == 0 and similarity > 0.88:
+        word_diff = abs(len(sentence.split()) - len(t5_corrected.split()))
+        # Only suppress T5 if LanguageTool found 0 errors AND T5 rewrote 2+ words (large rewrite)
+        if len(lt_matches) == 0 and word_diff >= 2:
             final_corrected = sentence
         elif similarity < 0.55:
             final_corrected = language_tool_python.utils.correct(sentence, lt_matches)
@@ -88,7 +100,8 @@ def process_sentence(sentence: str, use_overcorrection_guard: bool = True) -> di
     else:
         final_corrected = t5_corrected
 
-    if sentence[-1] in '.!?' and final_corrected[-1] not in '.!?':
+    # Safe punctuation guard
+    if sentence and final_corrected and sentence[-1] in '.!?' and final_corrected[-1] not in '.!?':
         final_corrected += sentence[-1]
 
     category, error_span, explanation = classify_error(sentence, final_corrected, lt_matches)
