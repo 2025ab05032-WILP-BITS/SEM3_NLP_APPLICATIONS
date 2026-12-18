@@ -1,7 +1,0 @@
-flask 
-transformers 
-torch 
-sentencepiece 
-nltk 
-language-tool-python 
-datasets
